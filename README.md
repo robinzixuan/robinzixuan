@@ -17,7 +17,7 @@
 
 ## I'm a Student, Researcher, Developer, and Traveler!!
 
-- 🔭 I am a PhD candidate in my third year at Northwestern University!
+- 🔭 I am a Final-year PhD candidate in my final year at Northwestern University and founder of NEXORA.AI Corp!
 - 🤖 I am conducting research under the mentorship of Professor Yan Chen at Northwestern University.
 - 🌱 I live in Chicago, IL 🤣
 - 👯 I’m looking to collaborate with other content creators
